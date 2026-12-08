@@ -28,6 +28,7 @@ export default defineConfig({
         babylonWebxrQuest: resolve(__dirname, "demos/babylon-webxr-quest/index.html"),
         hshlLogo3d: resolve(__dirname, "demos/hshl-logo-3d/index.html"),
         conceptVsMesh: resolve(__dirname, "demos/concept-vs-mesh/index.html"),
+        assetShowcase: resolve(__dirname, "demos/asset-showcase/index.html"),
       },
     },
   },
